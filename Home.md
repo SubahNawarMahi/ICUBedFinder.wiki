@@ -15,6 +15,6 @@ ICU Bed Finder App is an android app developed using Android Studio Platform. It
 
 7. Attractive UI design
 
-8.Users can also leave comments and reviews
+8. Users can also leave comments and reviews
 
 9. Easy to use
